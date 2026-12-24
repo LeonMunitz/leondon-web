@@ -1,0 +1,2615 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>León Munitz — Operaciones B2B, Procesos y Sistemas Operativos</title>
+  <meta name="description" content="CV interactivo y portafolio operativo de León Munitz: coordinación de operaciones B2B, diseño de procesos CRM y desarrollo de sistemas operativos en producción.">
+  <meta property="og:title" content="León Munitz — Operaciones B2B y Sistemas Operativos">
+  <meta property="og:description" content="Más de 15 años conectando terreno industrial, operaciones B2B y software práctico en producción.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://leondon.net/cv">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    :root {
+      --bg-deep: #07090f;
+      --bg-page: #0b0e14;
+      --bg-card: #11151f;
+      --bg-raised: #181e2c;
+      --border: rgba(238, 240, 245, 0.08);
+      --border-strong: rgba(238, 240, 245, 0.16);
+      --text-primary: #eef0f5;
+      --text-secondary: #a3a9b8;
+      --text-muted: #7a8296;
+      --accent: #58a6ff;
+      --accent-soft: rgba(88, 166, 255, 0.12);
+      --accent-border: rgba(88, 166, 255, 0.30);
+      --positive: #34d399;
+      --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+      --ease: cubic-bezier(0.22, 1, 0.36, 1);
+      color-scheme: dark;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 15px;
+      line-height: 1.55;
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      min-height: 100vh;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      color: inherit;
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+      border-radius: 6px;
+    }
+
+    .mono {
+      font-family: var(--font-mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Icons strictly uniform */
+    .icon {
+      width: 16px;
+      height: 16px;
+      stroke-width: 1.5;
+      flex-shrink: 0;
+    }
+
+    /* ================= HEADER ================= */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      height: 60px;
+      background-color: rgba(11, 14, 20, 0.90);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      background-color: var(--bg-raised);
+      border: 1px solid var(--border-strong);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--accent);
+    }
+
+    .brand-name {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 14px;
+      color: var(--text-secondary);
+    }
+
+    .nav-links a {
+      transition: color 150ms var(--ease);
+    }
+
+    .nav-links a:hover {
+      color: var(--text-primary);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .text-link {
+      font-size: 14px;
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: color 150ms var(--ease);
+    }
+
+    .text-link:hover {
+      color: var(--text-primary);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      transition: background-color 150ms var(--ease), border-color 150ms var(--ease), color 150ms var(--ease), transform 120ms var(--ease);
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-sm {
+      height: 36px;
+      padding: 0 14px;
+      font-size: 13px;
+    }
+
+    .btn-lg {
+      height: 44px;
+      padding: 0 20px;
+      font-size: 14px;
+    }
+
+    .btn-primary {
+      background-color: var(--text-primary);
+      color: var(--bg-page);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+    }
+
+    .btn-primary:hover {
+      background-color: #ffffff;
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-raised);
+      color: var(--text-primary);
+      border: 1px solid var(--border-strong);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    }
+
+    .btn-secondary:hover {
+      background-color: #202738;
+      border-color: rgba(238, 240, 245, 0.24);
+    }
+
+    .btn-quiet {
+      background-color: transparent;
+      color: var(--text-secondary);
+      border: 1px solid var(--border);
+    }
+
+    .btn-quiet:hover {
+      color: var(--text-primary);
+      background-color: var(--bg-raised);
+      border-color: var(--border-strong);
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      width: 36px;
+      height: 36px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      color: var(--text-primary);
+    }
+
+    .mobile-drawer {
+      display: none;
+      background-color: var(--bg-deep);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 24px 20px;
+    }
+
+    .mobile-drawer.open {
+      display: block;
+    }
+
+    .mobile-drawer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mobile-drawer-links a {
+      height: 40px;
+      display: flex;
+      align-items: center;
+      font-size: 14px;
+      color: var(--text-secondary);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .mobile-drawer-links a:last-child {
+      border-bottom: none;
+    }
+
+    /* ================= HERO ================= */
+    .hero {
+      padding: 72px 0 64px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.88fr);
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 20px;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background-color: var(--positive);
+      display: inline-block;
+    }
+
+    .hero-title {
+      font-size: 48px;
+      font-weight: 500;
+      line-height: 1.06;
+      letter-spacing: -0.025em;
+      color: var(--text-primary);
+      max-width: 17ch;
+    }
+
+    .hero-lead {
+      margin-top: 20px;
+      font-size: 17px;
+      line-height: 1.55;
+      color: var(--text-secondary);
+      max-width: 52ch;
+    }
+
+    .hero-actions {
+      margin-top: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .hero-proof-note {
+      margin-top: 24px;
+      font-size: 13px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    /* Hero right: Operational Dossier Card */
+    .dossier-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .dossier-top {
+      display: grid;
+      grid-template-columns: 112px minmax(0, 1fr);
+      gap: 16px;
+      align-items: center;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .portrait-wrap {
+      width: 112px;
+      height: 128px;
+      border-radius: 10px;
+      overflow: hidden;
+      background-color: var(--bg-raised);
+      border: 1px solid var(--border-strong);
+      position: relative;
+    }
+
+    .portrait-wrap::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 10px;
+      box-shadow: inset 0 0 16px rgba(11, 14, 20, 0.26);
+      pointer-events: none;
+    }
+
+    .portrait-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 16%;
+      filter: contrast(1.02) brightness(0.95);
+      display: block;
+    }
+
+    .dossier-identity h2 {
+      font-size: 18px;
+      font-weight: 500;
+      color: var(--text-primary);
+      line-height: 1.25;
+    }
+
+    .dossier-role {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-top: 4px;
+      line-height: 1.4;
+    }
+
+    .dossier-location {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 8px;
+    }
+
+    .spec-list {
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .spec-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 13px;
+    }
+
+    .spec-row:last-child {
+      border-bottom: none;
+    }
+
+    .spec-key {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .spec-val {
+      color: var(--text-primary);
+      text-align: right;
+    }
+
+    .spec-val-accent {
+      color: var(--accent);
+    }
+
+    .dossier-contact-bar {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .icon-btn-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .icon-btn {
+      width: 36px;
+      height: 36px;
+      border-radius: 8px;
+      background-color: var(--bg-raised);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 150ms var(--ease), color 150ms var(--ease), border-color 150ms var(--ease);
+    }
+
+    .icon-btn:hover {
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+      background-color: #202738;
+    }
+
+    .dossier-email-copy {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-secondary);
+      padding: 0 10px;
+      height: 36px;
+      border-radius: 8px;
+      background-color: var(--bg-raised);
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: color 150ms var(--ease), border-color 150ms var(--ease);
+    }
+
+    .dossier-email-copy:hover {
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+    }
+
+    /* ================= SECTIONS ================= */
+    .section {
+      padding: 64px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 32px;
+    }
+
+    .section-index {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--accent);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-title {
+      font-size: 28px;
+      font-weight: 500;
+      line-height: 1.15;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+    }
+
+    .section-sub {
+      margin-top: 8px;
+      font-size: 14px;
+      color: var(--text-secondary);
+      max-width: 58ch;
+    }
+
+    /* ================= METRICS (ASYMMETRIC) ================= */
+    .metrics-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1.65fr);
+      gap: 16px;
+    }
+
+    .metric-feature {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .metric-label {
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .metric-figure-lg {
+      font-size: 40px;
+      font-weight: 500;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+      color: var(--accent);
+      margin-top: 8px;
+    }
+
+    .metric-desc {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.5;
+    }
+
+    .metric-compare {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .metrics-secondary-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .metric-cell {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .metric-figure {
+      font-size: 30px;
+      font-weight: 500;
+      line-height: 1.1;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+      margin-top: 8px;
+    }
+
+    .metrics-footnote {
+      margin-top: 16px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* ================= SYSTEMS SHIPPED IN 2026 ================= */
+    .systems-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+      gap: 16px;
+    }
+
+    .system-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .system-card.lead {
+      grid-row: span 2;
+      border-color: var(--accent-border);
+      background-color: var(--bg-card);
+    }
+
+    .system-meta-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .system-state {
+      color: var(--positive);
+    }
+
+    .system-title {
+      font-size: 18px;
+      font-weight: 500;
+      color: var(--text-primary);
+      margin-top: 8px;
+    }
+
+    .system-summary {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-top: 8px;
+      line-height: 1.55;
+    }
+
+    .system-bullets {
+      list-style: none;
+      margin-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .system-bullets li {
+      font-size: 13px;
+      color: var(--text-secondary);
+      padding-left: 16px;
+      position: relative;
+      line-height: 1.5;
+    }
+
+    .system-bullets li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 8px;
+      width: 6px;
+      height: 1px;
+      background-color: var(--accent);
+    }
+
+    .system-bullets strong {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    .tag-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-secondary);
+      background-color: var(--bg-raised);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 3px 8px;
+    }
+
+    .system-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .inline-link {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: opacity 150ms var(--ease);
+    }
+
+    .inline-link:hover {
+      opacity: 0.82;
+    }
+
+    /* ================= EXPERIENCE ACCORDION ================= */
+    .exp-list {
+      display: flex;
+      flex-direction: column;
+      border-top: 1px solid var(--border);
+    }
+
+    .exp-item {
+      border-bottom: 1px solid var(--border);
+      transition: background-color 150ms var(--ease);
+    }
+
+    .exp-item.expanded {
+      background-color: var(--bg-card);
+    }
+
+    .exp-trigger {
+      width: 100%;
+      text-align: left;
+      padding: 20px 16px;
+      display: grid;
+      grid-template-columns: 36px minmax(0, 1fr) auto 28px;
+      gap: 16px;
+      align-items: center;
+      transition: background-color 150ms var(--ease);
+    }
+
+    .exp-trigger:hover {
+      background-color: rgba(24, 30, 44, 0.65);
+    }
+
+    .exp-num {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .exp-role {
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--text-primary);
+      line-height: 1.3;
+    }
+
+    .exp-org {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .exp-period {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      white-space: nowrap;
+      text-align: right;
+    }
+
+    .exp-chevron {
+      width: 28px;
+      height: 28px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-muted);
+      transition: transform 200ms var(--ease), color 150ms var(--ease);
+    }
+
+    .exp-item.expanded .exp-chevron {
+      transform: rotate(180deg);
+      color: var(--accent);
+    }
+
+    .collapsible {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      transition: grid-template-rows 280ms var(--ease), opacity 200ms var(--ease);
+    }
+
+    .collapsible.expanded {
+      grid-template-rows: 1fr;
+      opacity: 1;
+    }
+
+    .collapsible-inner {
+      overflow: hidden;
+      min-height: 0;
+    }
+
+    .exp-body {
+      padding: 0 16px 24px 68px;
+    }
+
+    .exp-bullets {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 72ch;
+    }
+
+    .exp-bullets li {
+      font-size: 14px;
+      color: var(--text-secondary);
+      padding-left: 16px;
+      position: relative;
+      line-height: 1.55;
+    }
+
+    .exp-bullets li::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 6px;
+      height: 1px;
+      background-color: var(--accent);
+    }
+
+    .exp-bullets strong {
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+
+    .exp-actions {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .exp-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    /* ================= FIELD TECHNICAL BASE ================= */
+    .field-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 32px;
+      align-items: center;
+    }
+
+    .field-copy p {
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      margin-top: 12px;
+    }
+
+    .field-copy p:first-of-type {
+      color: var(--text-primary);
+    }
+
+    .field-meta-strip {
+      margin-top: 20px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      padding: 16px 0;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .field-stat-num {
+      font-family: var(--font-mono);
+      font-size: 20px;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .field-stat-lbl {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .field-photos {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .photo-card {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px;
+    }
+
+    .photo-frame {
+      aspect-ratio: 4 / 5;
+      border-radius: 6px;
+      overflow: hidden;
+      background-color: var(--bg-deep);
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      display: block;
+      filter: contrast(1.04) saturate(0.9);
+    }
+
+    .photo-caption {
+      margin-top: 8px;
+      padding: 0 4px 2px;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    /* ================= SKILLS & EDUCATION ================= */
+    .two-col-split {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 48px;
+      align-items: start;
+    }
+
+    .skill-rows {
+      border-top: 1px solid var(--border);
+    }
+
+    .skill-row {
+      padding: 16px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .skill-row-title {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .skill-row-items {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    .edu-list {
+      border-top: 1px solid var(--border);
+    }
+
+    .edu-item {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .edu-trigger {
+      width: 100%;
+      padding: 16px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      text-align: left;
+    }
+
+    .edu-title {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .edu-org {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .edu-body {
+      padding-bottom: 16px;
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.55;
+    }
+
+    .edu-item.expanded .exp-chevron {
+      transform: rotate(180deg);
+      color: var(--accent);
+    }
+
+    /* ================= CONTACT CLOSING ================= */
+    .contact-panel {
+      background-color: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 40px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+      gap: 32px;
+      align-items: center;
+    }
+
+    .contact-title {
+      font-size: 28px;
+      font-weight: 500;
+      line-height: 1.15;
+      letter-spacing: -0.015em;
+      color: var(--text-primary);
+    }
+
+    .contact-sub {
+      margin-top: 12px;
+      font-size: 15px;
+      color: var(--text-secondary);
+      max-width: 48ch;
+      line-height: 1.55;
+    }
+
+    .contact-actions {
+      margin-top: 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      min-height: 48px;
+    }
+
+    .mischief-btn {
+      touch-action: manipulation;
+      user-select: none;
+      -webkit-user-select: none;
+      transition: transform 220ms var(--ease), background-color 150ms var(--ease), color 150ms var(--ease), border-color 150ms var(--ease);
+    }
+
+    .hire-feedback {
+      margin-top: 12px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+      min-height: 18px;
+    }
+
+    .contact-channels {
+      border-left: 1px solid var(--border);
+      padding-left: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .channel-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--text-secondary);
+      padding: 8px 10px;
+      border-radius: 8px;
+      transition: background-color 150ms var(--ease), color 150ms var(--ease);
+    }
+
+    .channel-row:hover {
+      background-color: var(--bg-raised);
+      color: var(--text-primary);
+    }
+
+    /* ================= FOOTER ================= */
+    .site-footer {
+      padding: 28px 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .footer-links a:hover {
+      color: var(--text-primary);
+    }
+
+    /* ================= MODALS ================= */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background-color: rgba(7, 9, 15, 0.82);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+    }
+
+    .modal-overlay.open {
+      display: flex;
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 780px;
+      max-height: 88vh;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .modal-box.compact {
+      max-width: 520px;
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-title {
+      font-size: 18px;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .modal-subtitle {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-top: 4px;
+    }
+
+    .search-wrap {
+      position: relative;
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .input-field,
+    .textarea-field {
+      width: 100%;
+      background-color: var(--bg-raised);
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      transition: border-color 150ms var(--ease);
+    }
+
+    .input-field {
+      height: 40px;
+      padding: 0 12px 0 38px;
+    }
+
+    .textarea-field {
+      padding: 12px;
+      resize: vertical;
+      min-height: 96px;
+      line-height: 1.5;
+    }
+
+    .input-field:focus,
+    .textarea-field:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .modal-scroll {
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding-right: 4px;
+    }
+
+    .tech-row {
+      background-color: var(--bg-deep);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+    }
+
+    .tech-row-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .tech-row-role {
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--text-primary);
+    }
+
+    .tech-row-date {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--accent);
+    }
+
+    .tech-row-org {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-top: 2px;
+    }
+
+    .tech-row-desc {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-top: 8px;
+      line-height: 1.55;
+    }
+
+    .modal-footer {
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .modal-cta-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      z-index: 70;
+      background-color: var(--bg-raised);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 180ms var(--ease), transform 180ms var(--ease);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 960px) {
+      .hero-grid,
+      .metrics-layout,
+      .systems-grid,
+      .field-grid,
+      .two-col-split,
+      .contact-panel {
+        grid-template-columns: 1fr;
+      }
+
+      .system-card.lead {
+        grid-row: auto;
+      }
+
+      .contact-channels {
+        border-left: none;
+        border-top: 1px solid var(--border);
+        padding-left: 0;
+        padding-top: 24px;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .container {
+        padding: 0 20px;
+      }
+
+      .nav-links,
+      .header-actions .text-link {
+        display: none;
+      }
+
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+
+      .hero {
+        padding: 36px 0 48px;
+      }
+
+      .hero-title {
+        font-size: 32px;
+        max-width: 100%;
+      }
+
+      .hero-lead {
+        font-size: 15px;
+      }
+
+      .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .hero-actions .btn {
+        width: 100%;
+      }
+
+      .section {
+        padding: 48px 0;
+      }
+
+      .section-head {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .metrics-secondary-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .exp-trigger {
+        grid-template-columns: 28px minmax(0, 1fr) 28px;
+        gap: 12px;
+        padding: 16px 8px;
+      }
+
+      .exp-period {
+        grid-column: 2;
+        text-align: left;
+        margin-top: 4px;
+      }
+
+      .exp-body {
+        padding: 0 8px 20px 40px;
+      }
+
+      .contact-panel {
+        padding: 24px;
+      }
+
+      .dossier-top {
+        grid-template-columns: 88px minmax(0, 1fr);
+      }
+
+      .portrait-wrap {
+        width: 88px;
+        height: 104px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand">
+        <span class="brand-mark">LM</span>
+        <span class="brand-name">León Munitz</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="/">← leondon.net</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#sistemas">Sistemas</a>
+        <a href="#trayectoria">Trayectoria</a>
+        <a href="#terreno">Base técnica</a>
+        <a href="#competencias">Formación</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="/assets/Leon_Munitz_CV.pdf" download="CV_Leon_Munitz.pdf" class="text-link">
+          <i data-lucide="download" class="icon"></i>
+          <span>Descargar PDF</span>
+        </a>
+        <a href="https://wa.me/5491164204035?text=Hola%20Le%C3%B3n,%20vi%20tu%20CV%20interactivo%20y%20me%20gustar%C3%ADa%20conversar." target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          <span>WhatsApp</span>
+        </a>
+        <button type="button" id="btn-mobile-menu" class="mobile-menu-btn" aria-label="Abrir menú" aria-expanded="false">
+          <i data-lucide="menu" class="icon"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="mobile-drawer" class="mobile-drawer">
+    <div class="mobile-drawer-links">
+      <a href="/">← Volver a leondon.net</a>
+      <a href="#resultados">Resultados</a>
+      <a href="#sistemas">Sistemas en producción</a>
+      <a href="#trayectoria">Trayectoria</a>
+      <a href="#terreno">Base técnica en terreno</a>
+      <a href="#competencias">Competencias y formación</a>
+      <a href="#contacto">Contacto</a>
+      <a href="/assets/Leon_Munitz_CV.pdf" download="CV_Leon_Munitz.pdf">Descargar CV en PDF</a>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- ================= HERO ================= -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-meta">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>San Fernando, Buenos Aires · Remoto e híbrido · Actualizado dic 2026</span>
+          </div>
+
+          <h1 class="hero-title">Operaciones B2B y sistemas que funcionan en el terreno</h1>
+
+          <p class="hero-lead">
+            Más de 15 años conectando dos mundos que suelen hablar idiomas distintos: el taller industrial y la dirección operativa. Ordeno operaciones comerciales, curo redes de prestadores y construyo herramientas reales en producción para que los equipos trabajen sin fricción y los números cierren.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#trayectoria" class="btn btn-primary btn-lg">
+              <span>Explorar trayectoria</span>
+              <i data-lucide="arrow-down" class="icon"></i>
+            </a>
+            <button type="button" id="btn-open-tech-hero" class="btn btn-secondary btn-lg">
+              <span>Archivo técnico (13 puestos)</span>
+            </button>
+          </div>
+
+          <div class="hero-proof-note mono">
+            <span>Argentina, Uruguay y UE · ERP y PWA en producción · Base electromecánica</span>
+          </div>
+        </div>
+
+        <!-- Operational Dossier Card -->
+        <aside class="dossier-card" aria-label="Ficha operativa de León Munitz">
+          <div class="dossier-top">
+            <div class="portrait-wrap">
+              <img src="/assets/leon-munitz.jpeg" alt="Retrato de León Munitz">
+            </div>
+            <div class="dossier-identity">
+              <h2>León Munitz</h2>
+              <div class="dossier-role">Coordinación de Operaciones B2B, Procesos CRM y Sistemas Operativos</div>
+              <div class="dossier-location">15+ años de trayectoria híbrida</div>
+            </div>
+          </div>
+
+          <div class="spec-list">
+            <div class="spec-row">
+              <span class="spec-key">Foco actual</span>
+              <span class="spec-val">Operaciones, Supply y Software a medida</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Mercados</span>
+              <span class="spec-val">Argentina, Uruguay y España (UE)</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Diferencial</span>
+              <span class="spec-val spec-val-accent">12 años en planta + sistemas en producción</span>
+            </div>
+          </div>
+
+          <div class="dossier-contact-bar">
+            <div class="icon-btn-group">
+              <a href="https://www.linkedin.com/in/león-munitz" target="_blank" rel="noopener noreferrer" class="icon-btn" title="LinkedIn" aria-label="LinkedIn">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                  <rect width="4" height="12" x="2" y="9"/>
+                  <circle cx="4" cy="4" r="2"/>
+                </svg>
+              </a>
+              <a href="https://wa.me/5491164204035?text=Hola%20Le%C3%B3n,%20vi%20tu%20CV%20interactivo%20y%20me%20gustar%C3%ADa%20conversar." target="_blank" rel="noopener noreferrer" class="icon-btn" title="WhatsApp" aria-label="WhatsApp">
+                <i data-lucide="message-circle" class="icon"></i>
+              </a>
+              <a href="mailto:l.munitz@leondon.net" class="icon-btn" title="Enviar correo" aria-label="Correo electrónico">
+                <i data-lucide="mail" class="icon"></i>
+              </a>
+            </div>
+            <button type="button" class="dossier-email-copy btn-copy" data-copy-text="l.munitz@leondon.net" data-copy-label="Correo">
+              <span>l.munitz@leondon.net</span>
+              <i data-lucide="copy" class="icon"></i>
+            </button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= 01. RESULTADOS ================= -->
+    <section id="resultados" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-index">01 · Resultados medibles</span>
+            <h2 class="section-title">Impacto comprobado en operaciones y cuentas</h2>
+          </div>
+        </div>
+
+        <div class="metrics-layout">
+          <div class="metric-feature">
+            <div>
+              <div class="metric-label">Cartera de deuda B2B recuperada</div>
+              <div class="metric-figure-lg tabular">USD 710.000</div>
+              <p class="metric-desc" style="margin-top: 12px;">
+                Conciliación de cuentas corrientes corporativas y cobranza directa sobre deuda vencida de maquinaria pesada, regularizando saldos sin romper la relación comercial con los clientes.
+              </p>
+            </div>
+            <div class="metric-compare">Coordinación nacional sobre cartera de 3.500+ cuentas B2B</div>
+          </div>
+
+          <div class="metrics-secondary-grid">
+            <div class="metric-cell">
+              <div>
+                <div class="metric-label">Pico de conversión CRM</div>
+                <div class="metric-figure tabular">67,6%</div>
+              </div>
+              <div class="metric-compare">Desde piso histórico de 38% a franja estable de 51% a 54%</div>
+            </div>
+
+            <div class="metric-cell">
+              <div>
+                <div class="metric-label">Capacidad diaria</div>
+                <div class="metric-figure tabular">3x</div>
+              </div>
+              <div class="metric-compare">De 3 a 6–9 servicios corporativos auditados por jornada</div>
+            </div>
+
+            <div class="metric-cell">
+              <div>
+                <div class="metric-label">Cuentas corporativas</div>
+                <div class="metric-figure tabular">3.500+</div>
+              </div>
+              <div class="metric-compare">Articulación entre ventas, repuestos, garantías y campo</div>
+            </div>
+          </div>
+        </div>
+
+        <p class="metrics-footnote">
+          Casos de estudio detallados y referencias comerciales comprobables disponibles al avanzar en la entrevista.
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= 02. SISTEMAS EN PRODUCCIÓN ================= -->
+    <section id="sistemas" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-index">02 · Sistemas propios en producción (2025 – 2026)</span>
+            <h2 class="section-title">Software operativo construido desde el problema real</h2>
+            <p class="section-sub">
+              Además de coordinar operaciones, diseño y pongo en producción herramientas a medida que resuelven cuellos de botella concretos de agenda, logística, stock y liquidación.
+            </p>
+          </div>
+        </div>
+
+        <div class="systems-grid">
+          <!-- Featured Lead System -->
+          <article class="system-card lead">
+            <div>
+              <div class="system-meta-row">
+                <span>Uruguay · Servicios y Edificios</span>
+                <span class="system-state">En producción</span>
+              </div>
+              <h3 class="system-title">Reluciente ERP — Gestión integral, PWA y Bot WhatsApp</h3>
+              <p class="system-summary">
+                Sistema completo a medida desplegado en VPS Linux para operar dirección, coordinación, logística, contabilidad y personal en campo de una empresa de servicios de limpieza y mantenimiento edilicio en Uruguay.
+              </p>
+
+              <ul class="system-bullets">
+                <li><strong>App móvil instalable (PWA) para operarias:</strong> agenda ordenada cronológicamente con control de visibilidad semana a semana, check-in de llegada y cierre, reporte de demoras y carga de evidencia fotográfica.</li>
+                <li><strong>Liquidación automatizada para contabilidad:</strong> exportación nativa a Excel (.xlsx) con fórmulas vivas de horas trabajadas, descansos, horas extra, domingos y feriados oficiales de Uruguay.</li>
+                <li><strong>Bot de WhatsApp 24/7 y ruta logística:</strong> agendamiento automático con detección de renovaciones, alertas diferenciadas para portal de edificios y sincronización de paradas logísticas en tiempo real.</li>
+                <li><strong>Control de acceso por rol:</strong> vistas independientes para dirección, coordinación, logística, contabilidad, operarias y administraciones de edificios, resguardando tarifas privadas.</li>
+              </ul>
+            </div>
+
+            <div class="tag-row">
+              <span class="tag">Python</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">Node.js WhatsApp Bot</span>
+              <span class="tag">PWA</span>
+              <span class="tag">Nginx · VPS</span>
+              <span class="tag">Excel openpyxl</span>
+            </div>
+          </article>
+
+          <!-- System 2 -->
+          <article class="system-card">
+            <div>
+              <div class="system-meta-row">
+                <span>Uruguay · Retail minorista</span>
+                <span>Fase 1 operativa</span>
+              </div>
+              <h3 class="system-title">Tu Mejor Precio — Control de stock y vencimientos</h3>
+              <p class="system-summary">
+                App móvil PWA para comercios de cercanía enfocada en eliminar pérdidas por vencimiento. Incluye escáner de códigos de barras por cámara trasera, lotes con semáforo configurable de capital en riesgo y pedidos agrupados por proveedor vía WhatsApp.
+              </p>
+            </div>
+
+            <div class="tag-row">
+              <span class="tag">Next.js 15</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">SQLite WAL</span>
+              <span class="tag">Docker</span>
+            </div>
+          </article>
+
+          <!-- System 3 -->
+          <article class="system-card">
+            <div>
+              <div class="system-meta-row">
+                <span>HealthTech · Producto propio</span>
+                <span>MVP en vivo</span>
+              </div>
+              <h3 class="system-title">Leondon.Net — Gamificación en salud</h3>
+              <p class="system-summary">
+                Diseño funcional y prototipado de mecánicas de recompensa y seguimiento cotidiano para la gestión de Diabetes Tipo 1 y TDAH, orientado a bajar la carga cognitiva y mejorar la adherencia terapéutica.
+              </p>
+            </div>
+
+            <div class="system-footer">
+              <div class="tag-row" style="border-top: none; padding-top: 0;">
+                <span class="tag">Arquitectura de producto</span>
+                <span class="tag">UX neurodivergente</span>
+              </div>
+              <a href="https://leondon.net" target="_blank" rel="noopener noreferrer" class="inline-link">
+                <span>leondon.net</span>
+                <i data-lucide="arrow-up-right" class="icon"></i>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 03. TRAYECTORIA ================= -->
+    <section id="trayectoria" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-index">03 · Trayectoria ejecutiva y operativa</span>
+            <h2 class="section-title">Experiencia laboral</h2>
+            <p class="section-sub">
+              Seleccioná cualquier rol para desplegar sus logros concretos, alcance y herramientas.
+            </p>
+          </div>
+
+          <button type="button" id="btn-toggle-all" class="btn btn-quiet btn-sm">
+            <i data-lucide="chevrons-down" class="icon"></i>
+            <span>Expandir todas</span>
+          </button>
+        </div>
+
+        <div class="exp-list" id="experience-list">
+
+          <!-- 01 ArreglaTodo -->
+          <div class="exp-item expanded">
+            <button type="button" class="exp-trigger" aria-expanded="true">
+              <span class="exp-num">01</span>
+              <div>
+                <div class="exp-role">Coordinador Operativo de Supply, QA de CRM y Atención Comercial</div>
+                <div class="exp-org">ArreglaTodo · Suryen S.A. (Uruguay · Remoto)</div>
+              </div>
+              <span class="exp-period">Oct 2025 – Actualidad</span>
+              <span class="exp-chevron" aria-hidden="true"><i data-lucide="chevron-down" class="icon"></i></span>
+            </button>
+            <div class="collapsible expanded">
+              <div class="collapsible-inner">
+                <div class="exp-body">
+                  <ul class="exp-bullets">
+                    <li><strong>Curación y gobierno de Supply:</strong> depuración, reclasificación y estandarización del alta de prestadores de servicios en plataforma, revisando perfiles, rubros activos y cumplimiento operativo.</li>
+                    <li><strong>Mejora de embudo y conversión:</strong> elevación del piso histórico de conversión comercial (~38%–41%) a la franja del 51%–54%, con pico de 67,6% (313 cierres sobre 463 solicitudes) tras centralizar la atención.</li>
+                    <li><strong>Diseño funcional de CRM y bandejas:</strong> propuestas de pantalla unificada, separación de bandejas operativas y criterios de convivencia entre agentes automatizados y atención humana.</li>
+                    <li><strong>Continuidad operativa y QA:</strong> seguimiento de servicios complejos, resolución de reclamos, informes semanales de alertas a dirección y soporte en procesos de migración de sistemas.</li>
+                  </ul>
+                  <div class="exp-actions">
+                    <div class="exp-tags">
+                      <span class="tag">Supply Operations</span>
+                      <span class="tag">CRM y QA</span>
+                      <span class="tag">Conversión comercial</span>
+                    </div>
+                    <button type="button" class="btn btn-quiet btn-sm btn-inquire" data-topic="ArreglaTodo — Supply, CRM y Conversión" data-detail="Coordinación de oferta, mejora de embudo comercial y diseño funcional de flujos en CRM.">
+                      <span>Consultar sobre este rol</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 02 E-commerce Internacional UE -->
+          <div class="exp-item">
+            <button type="button" class="exp-trigger" aria-expanded="false">
+              <span class="exp-num">02</span>
+              <div>
+                <div class="exp-role">Especialista en Operaciones de Pedidos e Incidencias B2B/B2C</div>
+                <div class="exp-org">Operación E-commerce Internacional · Mercado Europeo (España / UE · Remoto)</div>
+              </div>
+              <span class="exp-period">2026 – Actualidad</span>
+              <span class="exp-chevron" aria-hidden="true"><i data-lucide="chevron-down" class="icon"></i></span>
+            </button>
+            <div class="collapsible">
+              <div class="collapsible-inner">
+                <div class="exp-body">
+                  <ul class="exp-bullets">
+                    <li><strong>Gestión de ciclo completo de pedidos europeos:</strong> coordinación diaria con fabricantes, distribuidores y transportistas de España, Alemania y Polonia bajo cortes horarios estrictos de bandeja en cero.</li>
+                    <li><strong>Auditoría documental y de márgenes:</strong> validación técnica de proformas, facturas PDF, medidas, referencias, descuentos y márgenes antes del despacho y facturación.</li>
+                    <li><strong>Resolución de incidencias y logística inversa:</strong> manejo de roturas en tránsito, reposiciones, cancelaciones, abonos de proveedores y reclamos ante agencias (GLS, DPD, Ontime, UPS).</li>
+                    <li><strong>Stack operativo multicanal:</strong> operación coordinada en PrestaShop, FreeScout (HelpDesk), Trello con automatizaciones Butler y portales B2B de proveedores.</li>
+                  </ul>
+                  <div class="exp-actions">
+                    <div class="exp-tags">
+                      <span class="tag">E-commerce UE</span>
+                      <span class="tag">PrestaShop · FreeScout</span>
+                      <span class="tag">Logística internacional</span>
+                    </div>
+                    <button type="button" class="btn btn-quiet btn-sm btn-inquire" data-topic="Operaciones E-commerce Europeo" data-detail="Gestión de proveedores internacionales, auditoría de proformas y logística de pedidos en Europa.">
+                      <span>Consultar sobre este rol</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 03 Consultoría de Sistemas Operativos -->
+          <div class="exp-item">
+            <button type="button" class="exp-trigger" aria-expanded="false">
+              <span class="exp-num">03</span>
+              <div>
+                <div class="exp-role">Arquitecto de Procesos y Sistemas Operativos Independiente</div>
+                <div class="exp-org">Leondon Operational Systems (Argentina y Uruguay)</div>
+              </div>
+              <span class="exp-period">Nov 2025 – Actualidad</span>
+              <span class="exp-chevron" aria-hidden="true"><i data-lucide="chevron-down" class="icon"></i></span>
+            </button>
+            <div class="collapsible">
+              <div class="collapsible-inner">
+                <div class="exp-body">
+                  <ul class="exp-bullets">
+                    <li><strong>Diseño y puesta en producción de ERP y PWAs:</strong> desarrollo de sistemas operativos a medida (Reluciente ERP, Tu Mejor Precio y Leondon.Net) con despliegue en VPS Linux, bases SQLite y bots de WhatsApp.</li>
+                    <li><strong>Automatización administrativa:</strong> eliminación de cargas manuales repetitivas en liquidaciones contables, hojas de ruta logísticas y seguimiento de vencimientos.</li>
+                    <li><strong>Prototipado acelerado asistido por IA:</strong> validación de reglas de negocio e interfaces reales con usuarios finales en días, priorizando adopción real en terreno por sobre complejidad innecesaria.</li>
+                  </ul>
+                  <div class="exp-actions">
+                    <div class="exp-tags">
+                      <span class="tag">Sistemas a medida</span>
+                      <span class="tag">Automatización</span>
+                      <span class="tag">Product Lead</span>
+                    </div>
+                    <button type="button" class="btn btn-quiet btn-sm btn-inquire" data-topic="Leondon — Sistemas Operativos a Medida" data-detail="Arquitectura y puesta en producción de ERPs livianos, PWAs y automatizaciones WhatsApp.">
+                      <span>Consultar sobre este rol</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 04 Almango -->
+          <div class="exp-item">
+            <button type="button" class="exp-trigger" aria-expanded="false">
+              <span class="exp-num">04</span>
+              <div>
+                <div class="exp-role">Supervisor de Operaciones de Cuentas B2B</div>
+                <div class="exp-org">Almango · Cuenta principal: Sodimac Uruguay</div>
+              </div>
+              <span class="exp-period">Ene 2024 – Sep 2025</span>
+              <span class="exp-chevron" aria-hidden="true"><i data-lucide="chevron-down" class="icon"></i></span>
+            </button>
+            <div class="collapsible">
+              <div class="collapsible-inner">
+                <div class="exp-body">
+                  <ul class="exp-bullets">
+                    <li><strong>Escalabilidad operativa 3x:</strong> reingeniería de validación documental y carga en CRM/ERP, pasando de 3 a un promedio sostenido de 6 a 9 servicios corporativos resueltos y auditados por jornada.</li>
+                    <li><strong>Gestión integral de cuenta retail:</strong> coordinación punta a punta de instalaciones y asistencia técnica entre Sodimac y clientes finales, desde la orden hasta la facturación y cierre.</li>
+                    <li><strong>Red de prestadores y SLA:</strong> estandarización de protocolos de campo e instrucción de técnicos para sostener tiempos de respuesta y 100% de retención en las cuentas corporativas principales.</li>
+                  </ul>
+                  <div class="exp-actions">
+                    <div class="exp-tags">
+                      <span class="tag">Cuenta Sodimac</span>
+                      <span class="tag">SLA y CRM/ERP</span>
+                      <span class="tag">Red técnica</span>
+                    </div>
+                    <button type="button" class="btn btn-quiet btn-sm btn-inquire" data-topic="Almango — Cuenta Sodimac B2B" data-detail="Triplicación de la capacidad diaria auditada y estandarización de red de prestadores.">
+                      <span>Consultar sobre este rol</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 05 American Vial Group -->
+          <div class="exp-item">
+            <button type="button" class="exp-trigger" aria-expanded="false">
+              <span class="exp-num">05</span>
+              <div>
+                <div class="exp-role">Coordinador de Postventa y Operaciones B2B</div>
+                <div class="exp-org">American Vial Group · Maquinaria pesada y vial (Argentina)</div>
+              </div>
+              <span class="exp-period">Mar 2023 – Ene 2024</span>
+              <span class="exp-chevron" aria-hidden="true"><i data-lucide="chevron-down" class="icon"></i></span>
+            </button>
+            <div class="collapsible">
+              <div class="collapsible-inner">
+                <div class="exp-body">
+                  <ul class="exp-bullets">
+                    <li><strong>Recuperación financiera de cartera:</strong> conciliación de cuentas corrientes y cobranza B2B, regularizando más de USD 710.000 en deuda vencida preservando el vínculo comercial.</li>
+                    <li><strong>Cartera nacional de 3.500+ clientes corporativos:</strong> articulación técnica y comercial entre ventas, repuestos, almacén y garantías para maquinaria pesada en todo el país.</li>
+                    <li><strong>Logística federal por postas:</strong> diseño de un esquema de ruteo por relevos para técnicos de campo con flota reducida, bajando viáticos y tiempos muertos en ruta.</li>
+                    <li><strong>Ciclo completo de servicio:</strong> cotización de horas técnicas, reparaciones fuera de garantía, seguimiento de insumos críticos y facturación final.</li>
+                  </ul>
+                  <div class="exp-actions">
+                    <div class="exp-tags">
+                      <span class="tag">Cobranza B2B</span>
+                      <span class="tag">Postventa industrial</span>
+                      <span class="tag">Logística de campo</span>
+                    </div>
+                    <button type="button" class="btn btn-quiet btn-sm btn-inquire" data-topic="American Vial — Cartera y Logística" data-detail="Recuperación de USD 710.000 en deuda corporativa y sistema federal de postas técnicas.">
+                      <span>Consultar sobre este rol</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- 06 YoReparo -->
+          <div class="exp-item">
+            <button type="button" class="exp-trigger" aria-expanded="false">
+              <span class="exp-num">06</span>
+              <div>
+                <div class="exp-role">Coordinador de Eventos Digitales y Moderador Técnico</div>
+                <div class="exp-org">YoReparo · Comunidad técnica y economía circular</div>
+              </div>
+              <span class="exp-period">Mar 2022 – Actualidad</span>
+              <span class="exp-chevron" aria-hidden="true"><i data-lucide="chevron-down" class="icon"></i></span>
+            </button>
+            <div class="collapsible">
+              <div class="collapsible-inner">
+                <div class="exp-body">
+                  <ul class="exp-bullets">
+                    <li><strong>Operación de eventos masivos en vivo:</strong> moderación técnica y resolución de contingencias en capacitaciones simultáneas con picos de más de 700 asistentes (OBS Studio, Zoom y YouTube Live).</li>
+                    <li><strong>Criterio IT y hardware refurbished:</strong> difusión activa de la reparación, extensión de vida útil del equipamiento informático e industrial y valorización frente al descarte tecnológico.</li>
+                    <li><strong>Soporte en tiempo real:</strong> asistencia directa a docentes y participantes ante fallas de conectividad y coordinación de anuncios en vivo.</li>
+                  </ul>
+                  <div class="exp-actions">
+                    <div class="exp-tags">
+                      <span class="tag">OBS · Zoom · YouTube</span>
+                      <span class="tag">Economía circular</span>
+                      <span class="tag">Comunidad técnica</span>
+                    </div>
+                    <button type="button" class="btn btn-quiet btn-sm btn-inquire" data-topic="YoReparo — Streaming y Cultura Refurbished" data-detail="Moderación técnica para más de 700 asistentes y criterio de hardware recuperado.">
+                      <span>Consultar sobre este rol</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 04. BASE TÉCNICA EN TERRENO ================= -->
+    <section id="terreno" class="section">
+      <div class="container">
+        <div class="field-grid">
+          <div class="field-copy">
+            <span class="section-index">04 · Base técnica industrial (2009 – 2023)</span>
+            <h2 class="section-title">Doce años con la herramienta en la mano</h2>
+
+            <p>
+              Antes de coordinar operaciones B2B o construir sistemas, trabajé más de una década en paradas críticas de planta, subestaciones eléctricas, bombeo industrial y mantenimiento edilicio corporativo.
+            </p>
+            <p>
+              Ese recorrido en empresas como Fate, SKF, Halliburton, Mahle, Banco Santander, ICBC, Fuerza Bruta y operaciones aeroportuarias en 14 países me da una ventaja concreta: sé auditar un presupuesto técnico, hablar de igual a igual con un operario o con compras corporativas y detectar rápido cuándo un proceso falla en la calle.
+            </p>
+
+            <div class="field-meta-strip">
+              <div>
+                <div class="field-stat-num">13</div>
+                <div class="field-stat-lbl">Puestos registrados</div>
+              </div>
+              <div>
+                <div class="field-stat-num">12+</div>
+                <div class="field-stat-lbl">Años en campo</div>
+              </div>
+              <div>
+                <div class="field-stat-num">14</div>
+                <div class="field-stat-lbl">Países auditados CCTV</div>
+              </div>
+            </div>
+
+            <div style="margin-top: 24px;">
+              <button type="button" id="btn-open-tech-history" class="btn btn-secondary btn-lg">
+                <i data-lucide="folder-open" class="icon"></i>
+                <span>Abrir archivo histórico técnico (13 puestos)</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="field-photos">
+            <figure class="photo-card">
+              <div class="photo-frame">
+                <img src="/assets/leon_tecnico_tablero.jpg" alt="León Munitz en guardia técnica junto a tablero eléctrico">
+              </div>
+              <figcaption class="photo-caption">Guardia técnica y tableros eléctricos en planta e infraestructura crítica</figcaption>
+            </figure>
+
+            <figure class="photo-card">
+              <div class="photo-frame">
+                <img src="/assets/leon_taller_fuerzabruta.jpg" alt="León Munitz en taller de automatización mecatrónica de Fuerza Bruta">
+              </div>
+              <figcaption class="photo-caption">Taller de automatización escénica y mandos para giras (Fuerza Bruta)</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 05. COMPETENCIAS Y FORMACIÓN ================= -->
+    <section id="competencias" class="section">
+      <div class="container">
+        <div class="two-col-split">
+          <div>
+            <span class="section-index">05 · Dominio operativo y stack</span>
+            <h2 class="section-title">Competencias clave</h2>
+
+            <div class="skill-rows" style="margin-top: 24px;">
+              <div class="skill-row">
+                <div class="skill-row-title">Operaciones B2B, Supply y Postventa</div>
+                <div class="skill-row-items">Gobierno de red de prestadores, gestión de SLA, conciliación de cuentas corrientes, cotizaciones técnicas, logística de campo y atención de incidencias internacionales.</div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-title">Sistemas operativos y automatización</div>
+                <div class="skill-row-items">Diseño de flujos CRM/ERP, PrestaShop, FreeScout, Trello/Butler, Python, SQLite, Next.js/TypeScript, PWAs móviles, bots de WhatsApp y despliegue en Linux VPS.</div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-title">Datos y control de gestión</div>
+                <div class="skill-row-items">Excel avanzado (macros, tablas dinámicas, exportación automatizada), Power BI, auditoría de márgenes y embudos de conversión, detección de cuellos de botella.</div>
+              </div>
+              <div class="skill-row">
+                <div class="skill-row-title">Base electromecánica y criterio IT</div>
+                <div class="skill-row-items">Paradas de planta, normativa LOTO, bombas industriales (WEG, Wilo, Grundfos), auditoría de pañol, hardware refurbished y operación técnica de streaming (OBS, Zoom, YouTube Live).</div>
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <span class="section-index">06 · Formación</span>
+            <h2 class="section-title">Estudios y capacitaciones</h2>
+
+            <div class="edu-list" style="margin-top: 24px;">
+              <div class="edu-item">
+                <button type="button" class="edu-trigger" aria-expanded="false">
+                  <div>
+                    <div class="edu-title">Técnico Electromecánico y Bachiller</div>
+                    <div class="edu-org">E.E.T. N° 4 · Graduado oficial</div>
+                  </div>
+                  <span class="exp-chevron" aria-hidden="true"><i data-lucide="chevron-down" class="icon"></i></span>
+                </button>
+                <div class="collapsible">
+                  <div class="collapsible-inner">
+                    <div class="edu-body">
+                      Formación en electricidad industrial, mecánica aplicada, física, lectura de planos técnicos y control de calidad en producción de bienes y servicios.
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="edu-item">
+                <button type="button" class="edu-trigger" aria-expanded="false">
+                  <div>
+                    <div class="edu-title">Moderación Técnica y Economía Circular</div>
+                    <div class="edu-org">YoReparo</div>
+                  </div>
+                  <span class="exp-chevron" aria-hidden="true"><i data-lucide="chevron-down" class="icon"></i></span>
+                </button>
+                <div class="collapsible">
+                  <div class="collapsible-inner">
+                    <div class="edu-body">
+                      Especialización en extensión de vida útil de equipamiento informático e industrial, soporte técnico virtual y gestión de comunidades técnicas.
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="edu-item">
+                <button type="button" class="edu-trigger" aria-expanded="false">
+                  <div>
+                    <div class="edu-title">Análisis de Datos: Excel Avanzado y Power BI</div>
+                    <div class="edu-org">Modelado operativo y tableros</div>
+                  </div>
+                  <span class="exp-chevron" aria-hidden="true"><i data-lucide="chevron-down" class="icon"></i></span>
+                </button>
+                <div class="collapsible">
+                  <div class="collapsible-inner">
+                    <div class="edu-body">
+                      Automatización de planillas comerciales y operativas con macros, tablas dinámicas avanzadas y tableros de seguimiento de conversión y margen.
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="edu-item">
+                <button type="button" class="edu-trigger" aria-expanded="false">
+                  <div>
+                    <div class="edu-title">Gestión Comercial, Negociación B2B y CRM</div>
+                    <div class="edu-org">Cuentas corporativas y protocolos multicanal</div>
+                  </div>
+                  <span class="exp-chevron" aria-hidden="true"><i data-lucide="chevron-down" class="icon"></i></span>
+                </button>
+                <div class="collapsible">
+                  <div class="collapsible-inner">
+                    <div class="edu-body">
+                      Prospección y cierre comercial, manejo de objeciones con áreas de compras y diseño de protocolos de atención multicanal.
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 07. CONTACTO ================= -->
+    <section id="contacto" class="section" style="border-bottom: none;">
+      <div class="container">
+        <div class="contact-panel">
+          <div>
+            <span class="section-index">07 · Próximo paso</span>
+            <h2 class="contact-title">¿Necesitás ordenar una operación o construir un sistema que la gente use de verdad?</h2>
+            <p class="contact-sub">
+              Charlamos 15 minutos, vemos el problema concreto y te digo sin vueltas cómo lo encararía.
+            </p>
+
+            <div class="contact-actions">
+              <button type="button" id="btn-hire-yes" class="btn btn-primary btn-lg">
+                <span>Sí, hablemos</span>
+                <i data-lucide="arrow-right" class="icon"></i>
+              </button>
+              <button type="button" id="btn-hire-no" class="btn btn-quiet btn-lg mischief-btn">
+                <span>No por ahora</span>
+              </button>
+            </div>
+
+            <div id="hire-feedback" class="hire-feedback" aria-live="polite"></div>
+          </div>
+
+          <div class="contact-channels">
+            <a href="https://wa.me/5491164204035?text=Hola%20Le%C3%B3n,%20vi%20tu%20CV%20interactivo%20y%20me%20gustar%C3%ADa%20conversar." target="_blank" rel="noopener noreferrer" class="channel-row">
+              <i data-lucide="message-circle" class="icon"></i>
+              <span class="mono">+54 9 11 6420-4035</span>
+            </a>
+            <a href="mailto:l.munitz@leondon.net" class="channel-row">
+              <i data-lucide="mail" class="icon"></i>
+              <span class="mono">l.munitz@leondon.net</span>
+            </a>
+            <a href="https://www.linkedin.com/in/león-munitz" target="_blank" rel="noopener noreferrer" class="channel-row">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                <rect width="4" height="12" x="2" y="9"/>
+                <circle cx="4" cy="4" r="2"/>
+              </svg>
+              <span class="mono">linkedin.com/in/león-munitz</span>
+            </a>
+            <a href="/assets/Leon_Munitz_CV.pdf" download="CV_Leon_Munitz.pdf" class="channel-row">
+              <i data-lucide="file-text" class="icon"></i>
+              <span>Descargar versión PDF</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="mono">2026 · León Munitz · Operaciones B2B y Sistemas</span>
+      <div class="footer-links">
+        <a href="#inicio">Volver arriba</a>
+        <a href="/assets/Leon_Munitz_CV.pdf" download="CV_Leon_Munitz.pdf">Descargar PDF</a>
+        <a href="mailto:l.munitz@leondon.net">l.munitz@leondon.net</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= MODAL ARCHIVO TÉCNICO (13 PUESTOS) ================= -->
+  <div id="technical-history-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="tech-modal-title">
+    <div class="modal-box">
+      <div class="modal-header">
+        <div>
+          <h3 id="tech-modal-title" class="modal-title">Archivo histórico de experiencias técnicas</h3>
+          <p class="modal-subtitle">13 puestos registrados entre 2009 y 2023 en plantas industriales, infraestructura crítica y automatización</p>
+        </div>
+        <button type="button" id="close-tech-history-btn" class="icon-btn" aria-label="Cerrar archivo técnico">
+          <i data-lucide="x" class="icon"></i>
+        </button>
+      </div>
+
+      <div class="search-wrap">
+        <i data-lucide="search" class="icon search-icon"></i>
+        <input type="text" id="tech-history-search" class="input-field" placeholder="Buscar empresa o especialidad">
+      </div>
+
+      <div class="modal-scroll" id="tech-history-list">
+        <div class="tech-row">
+          <div class="tech-row-top">
+            <span class="tech-row-role">Mecánico Industrial y Electricista de Planta</span>
+            <span class="tech-row-date">Dic 2019 – Feb 2022</span>
+          </div>
+          <div class="tech-row-org">Imant SA · Planta Neumáticos Fate</div>
+          <p class="tech-row-desc">Ingreso como electricista para paradas anuales críticas y promoción a mecánico industrial por capacidad de diagnóstico electromecánico. Mantenimiento preventivo y correctivo en producción continua bajo bloqueo LOTO y trabajo en caliente.</p>
+        </div>
+
+        <div class="tech-row">
+          <div class="tech-row-top">
+            <span class="tech-row-role">Técnico de Mantenimiento Edilicio y Climatización</span>
+            <span class="tech-row-date">Ene 2020 – Abr 2020</span>
+          </div>
+          <div class="tech-row-org">Consultores de Empresas para MigSA · Cuenta Banco ICBC</div>
+          <p class="tech-row-desc">Mantenimiento integral edilicio en sucursales y dependencias bancarias: sistemas eléctricos de potencia e iluminación, climatización central HVAC y sanitarios.</p>
+        </div>
+
+        <div class="tech-row">
+          <div class="tech-row-top">
+            <span class="tech-row-role">Operario Técnico Multidisciplinario y Gestión de Fondo Fijo</span>
+            <span class="tech-row-date">Dic 2018 – Abr 2019</span>
+          </div>
+          <div class="tech-row-org">Servicios Generales SA · Clientes SKF, Halliburton y Mahle</div>
+          <p class="tech-row-desc">Trabajo polivalente en cuentas industriales: electricidad y herrería estructural en SKF; mantenimiento edilicio, coordinación de proveedores y fondo fijo en Halliburton; adecuación de espacios productivos en Mahle.</p>
+        </div>
+
+        <div class="tech-row">
+          <div class="tech-row-top">
+            <span class="tech-row-role">Técnico de Mantenimiento Electromecánico y Electrónico</span>
+            <span class="tech-row-date">Jun 2018 – Dic 2018</span>
+          </div>
+          <div class="tech-row-org">Neverland · Ares SA</div>
+          <p class="tech-row-desc">Mantenimiento preventivo y correctivo de atracciones electromecánicas y simuladores electrónicos de alto tránsito. Diagnóstico en circuitos de control, sensores, motores y protocolos de seguridad.</p>
+        </div>
+
+        <div class="tech-row">
+          <div class="tech-row-top">
+            <span class="tech-row-role">Especialista en Infraestructura Crítica y Subestaciones</span>
+            <span class="tech-row-date">Abr 2016 – Abr 2018</span>
+          </div>
+          <div class="tech-row-org">Gestam · Banco Santander Río, Jefatura GCBA y Village Recoleta</div>
+          <p class="tech-row-desc">Operación y mantenimiento en edificios corporativos de alta demanda. Guardias y control sobre subestaciones transformadoras, grupos electrógenos, tableros de transferencia automática y torres de enfriamiento.</p>
+        </div>
+
+        <div class="tech-row">
+          <div class="tech-row-top">
+            <span class="tech-row-role">Controller Operativo y Auditoría CCTV en 14 Países</span>
+            <span class="tech-row-date">Nov 2016 – Jul 2017</span>
+          </div>
+          <div class="tech-row-org">Wrapping · Operación aeroportuaria internacional</div>
+          <p class="tech-row-desc">Monitoreo y control de máquinas de embalaje de equipaje y operación en más de 30 aeropuertos internacionales. Análisis de códigos de fallas y auditoría por video CCTV en vivo y retrospectivo.</p>
+        </div>
+
+        <div class="tech-row">
+          <div class="tech-row-top">
+            <span class="tech-row-role">Operador y Encargado Nocturno de CCTV, Contingencias y Logística</span>
+            <span class="tech-row-date">Ago 2014 – Oct 2015</span>
+          </div>
+          <div class="tech-row-org">Blinser SRL</div>
+          <p class="tech-row-desc">Responsable de turno nocturno en central de monitoreo CCTV, conmutador central y coordinación entre mantenimiento, limpieza y seguridad. Atención a proveedores y custodia de depósitos.</p>
+        </div>
+
+        <div class="tech-row">
+          <div class="tech-row-top">
+            <span class="tech-row-role">Técnico de Automatización Mecatrónica, Escenografía y Giras</span>
+            <span class="tech-row-date">Feb 2014 – Ago 2014</span>
+          </div>
+          <div class="tech-row-org">Fuerza Bruta · Ozono Producciones</div>
+          <p class="tech-row-desc">Operación de maquinaria escénica en funciones en vivo. Armado en taller de mandos a distancia, cableado de señal y tableros eléctricos para giras internacionales; montaje y seguridad eléctrica en ensayos.</p>
+        </div>
+
+        <div class="tech-row">
+          <div class="tech-row-top">
+            <span class="tech-row-role">Operario de Mantenimiento Electromecánico y Salas de Máquinas</span>
+            <span class="tech-row-date">Sep 2013 – Feb 2014</span>
+          </div>
+          <div class="tech-row-org">APSA Alto Palermo SA · Alto Avellaneda Shopping</div>
+          <p class="tech-row-desc">Operación y mantenimiento en subestación transformadora, máquinas de frío central, ventilación y torres de enfriamiento. Armado, desarmado y mantenimiento de bombas industriales.</p>
+        </div>
+
+        <div class="tech-row">
+          <div class="tech-row-top">
+            <span class="tech-row-role">Técnico de Mantenimiento Edilicio Corporativo</span>
+            <span class="tech-row-date">Nov 2012 – Sep 2013</span>
+          </div>
+          <div class="tech-row-org">Bowers &amp; Simmons · Edificio Colonos Plaza (Itaú, Pluspetrol, Forum)</div>
+          <p class="tech-row-desc">Mantenimiento preventivo y correctivo en edificios corporativos: instalaciones sanitarias, tableros de iluminación y fuerza motriz, grupos de presión y climatización.</p>
+        </div>
+
+        <div class="tech-row">
+          <div class="tech-row-top">
+            <span class="tech-row-role">Técnico de Cuadrilla Móvil y Logística de Sucursales</span>
+            <span class="tech-row-date">Ene 2012 – Nov 2012</span>
+          </div>
+          <div class="tech-row-org">Piram Ingeniería · HSBC, Supervielle, Citi, Patagonia y Nextel</div>
+          <p class="tech-row-desc">Control de stock de pañol, informes técnicos y atención en cuadrilla móvil para sucursales bancarias y nodos de Nextel, culminando asignado de forma fija en sede HSBC Lezama.</p>
+        </div>
+
+        <div class="tech-row">
+          <div class="tech-row-top">
+            <span class="tech-row-role">Representante de Atención Comercial B2C y Back Office</span>
+            <span class="tech-row-date">Nov 2010 – Ene 2012</span>
+          </div>
+          <div class="tech-row-org">Contax · Campaña Telecom Personal</div>
+          <p class="tech-row-desc">Atención telefónica comercial, soporte de canales de venta, gestión de back office, resolución de reclamos y fidelización de cartera.</p>
+        </div>
+
+        <div class="tech-row">
+          <div class="tech-row-top">
+            <span class="tech-row-role">Operario de Mantenimiento Preventivo y Predictivo</span>
+            <span class="tech-row-date">May 2010 – Nov 2010</span>
+          </div>
+          <div class="tech-row-org">Ruky SRL · Cuenta exclusiva American Express</div>
+          <p class="tech-row-desc">Rutinas de mantenimiento preventivo, predictivo y correctivo en oficinas corporativas de American Express asegurando continuidad operativa sin interrupciones.</p>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <span id="tech-count-label">13 antecedentes registrados</span>
+        <button type="button" id="close-tech-history-footer" class="btn btn-quiet btn-sm">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= MODAL DE CONSULTA DIRECTA ================= -->
+  <div id="inquiry-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-context-title">
+    <div class="modal-box compact">
+      <div class="modal-header">
+        <div>
+          <h3 id="modal-context-title" class="modal-title">Consulta directa</h3>
+          <p id="modal-context-description" class="modal-subtitle">Elegí el canal más cómodo para enviarme el mensaje</p>
+        </div>
+        <button type="button" id="close-modal-btn" class="icon-btn" aria-label="Cerrar ventana">
+          <i data-lucide="x" class="icon"></i>
+        </button>
+      </div>
+
+      <div>
+        <label for="modal-custom-message" style="display: block; font-size: 12px; color: var(--text-secondary); margin-bottom: 8px;">
+          Mensaje (podés editarlo antes de enviar)
+        </label>
+        <textarea id="modal-custom-message" class="textarea-field"></textarea>
+      </div>
+
+      <div class="modal-cta-stack">
+        <button type="button" id="btn-send-whatsapp" class="btn btn-primary btn-lg">
+          <i data-lucide="message-circle" class="icon"></i>
+          <span>Enviar por WhatsApp</span>
+        </button>
+        <button type="button" id="btn-send-email" class="btn btn-secondary btn-lg">
+          <i data-lucide="mail" class="icon"></i>
+          <span>Enviar por correo (l.munitz@leondon.net)</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div id="global-toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide) {
+        window.lucide.createIcons();
+      }
+
+      /* Mobile menu */
+      const mobileBtn = document.getElementById('btn-mobile-menu');
+      const mobileDrawer = document.getElementById('mobile-drawer');
+      if (mobileBtn && mobileDrawer) {
+        mobileBtn.addEventListener('click', () => {
+          const isOpen = mobileDrawer.classList.toggle('open');
+          mobileBtn.setAttribute('aria-expanded', String(isOpen));
+        });
+        mobileDrawer.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => {
+            mobileDrawer.classList.remove('open');
+            mobileBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      /* Experience accordions */
+      const expItems = document.querySelectorAll('.exp-item');
+      expItems.forEach(item => {
+        const trigger = item.querySelector('.exp-trigger');
+        const panel = item.querySelector('.collapsible');
+        if (!trigger) return;
+        if (!panel) return;
+        trigger.addEventListener('click', () => {
+          const expanded = item.classList.toggle('expanded');
+          panel.classList.toggle('expanded', expanded);
+          trigger.setAttribute('aria-expanded', String(expanded));
+        });
+      });
+
+      /* Expand / collapse all */
+      const btnToggleAll = document.getElementById('btn-toggle-all');
+      let allExpanded = false;
+      if (btnToggleAll) {
+        btnToggleAll.addEventListener('click', () => {
+          allExpanded = !allExpanded;
+          expItems.forEach(item => {
+            const trigger = item.querySelector('.exp-trigger');
+            const panel = item.querySelector('.collapsible');
+            item.classList.toggle('expanded', allExpanded);
+            if (panel) panel.classList.toggle('expanded', allExpanded);
+            if (trigger) trigger.setAttribute('aria-expanded', String(allExpanded));
+          });
+          btnToggleAll.innerHTML = allExpanded
+            ? '<i data-lucide="chevrons-up" class="icon"></i><span>Colapsar todas</span>'
+            : '<i data-lucide="chevrons-down" class="icon"></i><span>Expandir todas</span>';
+          if (window.lucide) window.lucide.createIcons();
+        });
+      }
+
+      /* Education accordions */
+      document.querySelectorAll('.edu-item').forEach(item => {
+        const trigger = item.querySelector('.edu-trigger');
+        const panel = item.querySelector('.collapsible');
+        if (!trigger) return;
+        if (!panel) return;
+        trigger.addEventListener('click', () => {
+          const expanded = item.classList.toggle('expanded');
+          panel.classList.toggle('expanded', expanded);
+          trigger.setAttribute('aria-expanded', String(expanded));
+        });
+      });
+
+      /* Technical archive modal */
+      const techModal = document.getElementById('technical-history-modal');
+      const openTechBtns = [
+        document.getElementById('btn-open-tech-history'),
+        document.getElementById('btn-open-tech-hero')
+      ];
+      const closeTechBtns = [
+        document.getElementById('close-tech-history-btn'),
+        document.getElementById('close-tech-history-footer')
+      ];
+      const techSearch = document.getElementById('tech-history-search');
+      const techCount = document.getElementById('tech-count-label');
+
+      function openTechModal() {
+        if (!techModal) return;
+        techModal.classList.add('open');
+        document.body.style.overflow = 'hidden';
+        if (techSearch) techSearch.focus();
+      }
+
+      function closeTechModal() {
+        if (!techModal) return;
+        techModal.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      openTechBtns.forEach(b => b && b.addEventListener('click', openTechModal));
+      closeTechBtns.forEach(b => b && b.addEventListener('click', closeTechModal));
+      if (techModal) {
+        techModal.addEventListener('click', e => {
+          if (e.target === techModal) closeTechModal();
+        });
+      }
+
+      if (techSearch) {
+        techSearch.addEventListener('input', () => {
+          const term = techSearch.value.toLowerCase().trim();
+          const rows = document.querySelectorAll('.tech-row');
+          let visible = 0;
+          rows.forEach(row => {
+            const match = row.textContent.toLowerCase().includes(term);
+            row.style.display = match ? '' : 'none';
+            if (match) visible++;
+          });
+          if (techCount) {
+            techCount.textContent = visible === 1
+              ? '1 antecedente encontrado'
+              : `${visible} antecedentes mostrados`;
+          }
+        });
+      }
+
+      /* Inquiry modal */
+      const inquiryModal = document.getElementById('inquiry-modal');
+      const closeInquiryBtn = document.getElementById('close-modal-btn');
+      const ctxTitle = document.getElementById('modal-context-title');
+      const ctxDesc = document.getElementById('modal-context-description');
+      const msgInput = document.getElementById('modal-custom-message');
+      const btnWA = document.getElementById('btn-send-whatsapp');
+      const btnMail = document.getElementById('btn-send-email');
+
+      let currentSubject = 'Consulta sobre tu perfil profesional';
+
+      function openInquiry(title, desc, text, subject) {
+        currentSubject = subject ? subject : title;
+        if (ctxTitle) ctxTitle.textContent = title;
+        if (ctxDesc) ctxDesc.textContent = desc;
+        if (msgInput) msgInput.value = text;
+        if (inquiryModal) {
+          inquiryModal.classList.add('open');
+          document.body.style.overflow = 'hidden';
+        }
+      }
+
+      function closeInquiry() {
+        if (!inquiryModal) return;
+        inquiryModal.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+
+      document.querySelectorAll('.btn-inquire').forEach(btn => {
+        btn.addEventListener('click', e => {
+          e.stopPropagation();
+          const topic = btn.getAttribute('data-topic') ?? 'Trayectoria';
+          const detail = btn.getAttribute('data-detail') ?? 'Conversar sobre este rol';
+          openInquiry(
+            topic,
+            detail,
+            `Hola León, vi tu CV actualizado y me interesó tu experiencia en "${topic}". Me gustaría conversar sobre este tema.`,
+            `Consulta: ${topic}`
+          );
+        });
+      });
+
+      if (closeInquiryBtn) closeInquiryBtn.addEventListener('click', closeInquiry);
+      if (inquiryModal) {
+        inquiryModal.addEventListener('click', e => {
+          if (e.target === inquiryModal) closeInquiry();
+        });
+      }
+
+      if (btnWA) {
+        btnWA.addEventListener('click', () => {
+          const txt = msgInput ? msgInput.value.trim() : '';
+          window.open(`https://wa.me/5491164204035?text=${encodeURIComponent(txt)}`, '_blank', 'noopener,noreferrer');
+          closeInquiry();
+        });
+      }
+
+      if (btnMail) {
+        btnMail.addEventListener('click', () => {
+          const txt = msgInput ? msgInput.value.trim() : '';
+          window.location.href = `mailto:l.munitz@leondon.net?subject=${encodeURIComponent(currentSubject)}&body=${encodeURIComponent(txt)}`;
+          closeInquiry();
+        });
+      }
+
+      /* Closing CTA & subtle mischief button */
+      const btnYes = document.getElementById('btn-hire-yes');
+      const btnNo = document.getElementById('btn-hire-no');
+      const feedback = document.getElementById('hire-feedback');
+      let noCount = 0;
+
+      if (btnYes) {
+        btnYes.addEventListener('click', () => {
+          openInquiry(
+            'Coordinar conversación',
+            'Enviame un mensaje por WhatsApp o correo para agendar una charla',
+            'Hola León, revisé tu CV actualizado y me gustaría coordinar una charla sobre una oportunidad o proyecto.',
+            'Propuesta de conversación — León Munitz'
+          );
+        });
+      }
+
+      if (btnNo) {
+        btnNo.addEventListener('click', e => {
+          e.preventDefault();
+          noCount++;
+          const mobile = window.innerWidth < 640;
+          if (noCount === 1) {
+            btnNo.style.transform = `translate(${mobile ? 20 : 48}px, ${mobile ? -10 : -14}px)`;
+            btnNo.textContent = '¿Seguro?';
+            if (feedback) feedback.textContent = 'Ese botón suele resistirse en el primer intento.';
+          } else if (noCount === 2) {
+            btnNo.style.transform = `translate(${mobile ? -18 : -44}px, ${mobile ? 10 : 12}px)`;
+            btnNo.textContent = 'Una charla de 10 min no cuesta nada';
+            if (feedback) feedback.textContent = 'Segundo intento. Si preferís, conectemos por LinkedIn.';
+          } else {
+            btnNo.style.transform = 'translate(0, 0)';
+            btnNo.textContent = 'Conectar en LinkedIn';
+            if (feedback) feedback.textContent = 'Abriendo perfil de LinkedIn.';
+            window.open('https://www.linkedin.com/in/león-munitz', '_blank', 'noopener,noreferrer');
+          }
+        });
+      }
+
+      /* Copy buttons */
+      const toast = document.getElementById('global-toast');
+      let toastTimer = null;
+
+      function showToast(msg) {
+        if (!toast) return;
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('show'), 2600);
+      }
+
+      document.querySelectorAll('.btn-copy').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const text = btn.getAttribute('data-copy-text') ?? '';
+          const label = btn.getAttribute('data-copy-label') ?? 'Dato';
+          if (navigator.clipboard && text) {
+            navigator.clipboard.writeText(text)
+              .then(() => showToast(`${label} copiado: ${text}`))
+              .catch(() => showToast(text));
+          } else {
+            showToast(text);
+          }
+        });
+      });
+
+      /* Escape closes open modals */
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') {
+          closeTechModal();
+          closeInquiry();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
